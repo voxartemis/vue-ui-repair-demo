@@ -15,7 +15,7 @@ import * as repaired from "./repairs";
 import * as legacy from "./legacy";
 const queryParams = new URLSearchParams(location.search);
 const mode = ref<Mode>(
-  queryParams.get("mode") === "after" ? "after" : "before",
+  queryParams.get("mode") === "before" ? "before" : "after",
 );
 const view = ref<"inbox" | "repairs">(
   queryParams.get("view") === "repairs" ? "repairs" : "inbox",
