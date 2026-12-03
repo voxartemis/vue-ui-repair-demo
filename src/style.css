@@ -674,7 +674,7 @@ td .product-name {
 .before-copy b {
   color: #a6724c;
 }
-.pending-repair-copy b {
+.after-copy b {
   color: #2c7652;
 }
 .scenario {
@@ -904,10 +904,10 @@ td .product-name {
   .metrics .pipeline > small {
     margin-left: auto;
   }
-  .pending-repair .date {
+  .after .date {
     display: none;
   }
-  .pending-repair th:nth-child(5) {
+  .after th:nth-child(5) {
     display: none;
   }
   .repair-strip {
@@ -1058,18 +1058,18 @@ td .product-name {
   .filters select {
     flex: 1;
   }
-  .pending-repair .table-shell {
+  .after .table-shell {
     padding: 0 16px;
   }
-  .pending-repair table,
-  .pending-repair tbody {
+  .after table,
+  .after tbody {
     display: block;
     width: 100%;
   }
-  .pending-repair thead {
+  .after thead {
     display: none;
   }
-  .pending-repair tr {
+  .after tr {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 11px 8px;
@@ -1078,51 +1078,51 @@ td .product-name {
     margin-bottom: 12px;
     padding: 16px;
   }
-  .pending-repair td {
+  .after td {
     display: block;
     border: 0;
     padding: 0;
     min-width: 0;
   }
-  .pending-repair td:first-child {
+  .after td:first-child {
     grid-column: 1/-1;
     padding-bottom: 9px;
     border-bottom: 1px solid #eef2ef;
   }
-  .pending-repair td strong {
+  .after td strong {
     white-space: normal;
     font-size: 14px;
   }
-  .pending-repair td small {
+  .after td small {
     font-size: 12px;
   }
-  .pending-repair td:before {
+  .after td:before {
     content: attr(data-label);
     display: block;
     font-size: 10px;
     color: #819388;
     margin-bottom: 5px;
   }
-  .pending-repair td:first-child:before,
-  .pending-repair .action-cell:before {
+  .after td:first-child:before,
+  .after .action-cell:before {
     display: none;
   }
-  .pending-repair .date {
+  .after .date {
     display: none;
   }
-  .pending-repair .amount {
+  .after .amount {
     font-size: 14px;
   }
-  .pending-repair .action-cell {
+  .after .action-cell {
     display: flex;
     align-items: flex-end;
     justify-content: flex-end;
   }
-  .pending-repair .row-button {
+  .after .row-button {
     font-size: 12px;
     padding: 8px 15px;
   }
-  .pending-repair .status-pill {
+  .after .status-pill {
     display: inline-block;
     font-size: 12px;
   }
@@ -1276,11 +1276,11 @@ td small,
   .metrics article strong small {
     font-size: 12px;
   }
-  .pending-repair td:before {
+  .after td:before {
     font-size: 12px;
   }
-  .pending-repair .status-pill,
-  .pending-repair .row-button {
+  .after .status-pill,
+  .after .row-button {
     font-size: 14px;
   }
   .page-footer {
@@ -1297,6 +1297,8 @@ td small,
 }
 
 /* Tablet layouts retain a usable scroll area before switching to cards. */
-@media (min-width: 761px) and (max-width: 1100px) { .pending-repair .table-shell { overflow-x: auto; } }
-
-.after table {min-width:960px}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .after .table-shell {
+    overflow-x: auto;
+  }
+}
